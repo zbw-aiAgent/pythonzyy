@@ -1,0 +1,22 @@
+int main() {
+    c_flag(); // 检查标识位
+    init();   // 系统初始化
+    
+    int choice;
+    while (1) {
+        print_login_menu(); // 打印菜单
+        choice = user_select(); // 获取用户选择
+        
+        switch(choice) {
+            case 1: root_login(); break;
+            case 2: user_login(); break;
+            case 3: user_register(); break;
+            case 4: 
+                printf("感谢使用，再见！\n");
+                return 0;
+            default: 
+                printf("输入错误，请重新选择！\n");
+        }
+    }
+    return 0;
+}
